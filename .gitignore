@@ -1,0 +1,50 @@
+# ==============================
+# CoirSmart Git Ignore
+# ==============================
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE temporary files
+.vscode/
+.idea/
+*.swp
+*~
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# STM32 generated build output
+Debug/
+Release/
+
+# Compiler generated files
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.elf
